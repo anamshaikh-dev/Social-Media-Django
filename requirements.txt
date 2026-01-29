@@ -1,0 +1,10 @@
+asgiref
+Django
+mysql-connector-python
+mysqlclient
+pillow
+psycopg2
+PyMySQL
+python-dotenv
+sqlparse
+typing_extensions
