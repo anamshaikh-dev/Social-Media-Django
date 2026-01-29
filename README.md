@@ -25,22 +25,29 @@ A modern social media web application built with *Django* and *MySQL*, allowing 
 ---
 
 ## Screenshots
+*Login / Signup*  
+
+![LOGIN](screenshots/login.JPG)
 
 *Homepage / Feed*  
 
-![Homepage](screenshots/homepage.png)
+![Homepage](screenshots/media_home.JPG)
 
 *User Profile*  
 
-![Profile](screenshots/profile.png)
+![Profile](screenshots/profile.JPG)
 
 *Create Post / Upload Image*  
 
-![Create Post](screenshots/create_post.png)
+![Create Post](screenshots/create_post.JPG)
 
 *Comments Section*  
 
-![Comments](screenshots/comments.png)
+![Comments](screenshots/comment.JPG)
+
+*Saved Post*  
+
+![Comments](screenshots/saved.JPG)
 
 > Make sure the screenshots exist in the screenshots/ folder in your repo.
 
